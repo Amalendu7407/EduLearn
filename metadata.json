@@ -1,0 +1,6 @@
+{
+  "name": "EduLearn",
+  "description": "EduLearn is a polished, fully interactive educational platform containing structured academic programs, expert trainer profiles, detailed course modules, active student success blogs, enrollment portals, and student query facilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
